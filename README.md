@@ -8,6 +8,7 @@ This code repository is based on the official Chinese-CLIP. ([LINK](https://gith
 | [Paper](https://arxiv.org/pdf/2405.14137) |
 
 ## News
+* 2026.12.24 We updated [RET-CLIP+](https://github.com/sStonemason/RET-CLIP-PLUS) with VisionFlow pretraining code and [downstream evaluation scripts and instructions](https://github.com/sStonemason/RET-CLIP-PLUS/blob/main/docs/EVALUATION.md).
 * 2026.1.30 Introducing RET-CLIP➕ -- PLUS version of RET-CLIP. ([LINK](https://github.com/sStonemason/RET-CLIP-PLUS))
 * 2026.1.29 ⭐Introducing ReVision -- the most powerful retinal foundation model to date. ([LINK](https://arxiv.org/abs/2512.14499))
 * 2024.7.16 Fix several bugs in the code.
