@@ -1,15 +1,6 @@
-# Third-party notices
+Chinese-CLIP - MIT
+https://github.com/OFA-Sys/Chinese-CLIP
 
-The [project license](LICENSE) applies to the original contributions of RET-CLIP and the official RET-CLIP pretrained weights as described in the [README](README.md#license). Third-party material remains subject to its original terms. External datasets and third-party model weights are outside the scope of this license.
-
-## CLIP implementations
-
-RET-CLIP builds on [Chinese-CLIP](https://github.com/OFA-Sys/Chinese-CLIP) and [CLIP](https://github.com/openai/CLIP). The ImageNet evaluation templates also draw on [OpenCLIP](https://github.com/mlfoundations/open_clip). The following MIT notices apply to the corresponding upstream code.
-
-<details>
-<summary>Chinese-CLIP — MIT</summary>
-
-```text
 Copyright (c) 2022-2023 OFA-Sys Team
 
 Copyright (c) 2012-2022 Gabriel Ilharco, Mitchell Wortsman, Nicholas Carlini, Rohan Taori, Achal Dave, Vaishaal Shankar, John Miller, Hongseok Namkoong, Hannaneh Hajishirzi, Ali Farhadi, Ludwig Schmidt
@@ -32,14 +23,10 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
 
-</details>
+OpenAI CLIP - MIT
+https://github.com/openai/CLIP
 
-<details>
-<summary>OpenAI CLIP — MIT</summary>
-
-```text
 MIT License
 
 Copyright (c) 2021 OpenAI
@@ -61,14 +48,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```
 
-</details>
+OpenCLIP - MIT
+https://github.com/mlfoundations/open_clip
 
-<details>
-<summary>OpenCLIP — MIT</summary>
-
-```text
 Copyright (c) 2012-2021 Gabriel Ilharco, Mitchell Wortsman,
 Nicholas Carlini, Rohan Taori, Achal Dave, Vaishaal Shankar,
 John Miller, Hongseok Namkoong, Hannaneh Hajishirzi, Ali Farhadi,
@@ -92,18 +75,13 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
 
-</details>
+Apache License 2.0
+BERT tokenizer, configuration and model (clip/bert_tokenizer.py,
+clip/configuration_bert.py and clip/modeling_bert.py)
+https://github.com/google-research/bert
+https://github.com/huggingface/transformers
 
-## BERT
-
-The files [bert_tokenizer.py](RET_CLIP/clip/bert_tokenizer.py), [configuration_bert.py](RET_CLIP/clip/configuration_bert.py), and [modeling_bert.py](RET_CLIP/clip/modeling_bert.py) contain or adapt [Google BERT](https://github.com/google-research/bert) and [Hugging Face Transformers](https://github.com/huggingface/transformers) code. Their existing copyright and license notices apply.
-
-<details>
-<summary>Apache License 2.0</summary>
-
-```text
 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -305,6 +283,3 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-```
-
-</details>
