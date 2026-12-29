@@ -34,3 +34,11 @@ If you encounter any issue while downloading or using the pretrained model, plea
 | Vision Backbone  |      Text Backbone      |                                                                                               |
 |-----------|:------------:|:---------------------------------------------------------------------------------------------:|
 | **ViT-b-16** | **RoBERTa-wwm-ext-base-chinese** | [LINK](https://drive.google.com/file/d/1lYrAg5qzFbNghEW-3UB36v9WL-mo5eN9/view?usp=sharing) |
+
+## License
+
+The original **RET-CLIP** code and the official pretrained weights linked above are licensed under [CC BY-NC 4.0](LICENSE). Third-party components retain their [original licenses](THIRD_PARTY_NOTICES.md).
+
+You may conduct noncommercial research, publish your findings, and share fine-tuned weights for noncommercial use. When sharing code or weights, credit the original authors, retain existing notices, link to the [license](https://creativecommons.org/licenses/by-nc/4.0/), and indicate any changes.
+
+**Commercial use requires separate authorization.** For licensing inquiries, contact [j4reddu@gmail.com](mailto:j4reddu@gmail.com).
